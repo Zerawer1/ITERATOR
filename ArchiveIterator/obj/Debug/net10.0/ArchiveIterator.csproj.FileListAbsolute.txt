@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\bin\Debug\net10.0\ArchiveIterator.exe
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\bin\Debug\net10.0\ArchiveIterator.deps.json
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\bin\Debug\net10.0\ArchiveIterator.runtimeconfig.json
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\bin\Debug\net10.0\ArchiveIterator.dll
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\bin\Debug\net10.0\ArchiveIterator.pdb
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.dll
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\refint\ArchiveIterator.dll
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.pdb
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ArchiveIterator.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Desktop\ITERATOR\ArchiveIterator\obj\Debug\net10.0\ref\ArchiveIterator.dll
